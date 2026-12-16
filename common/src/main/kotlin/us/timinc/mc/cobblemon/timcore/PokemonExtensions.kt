@@ -13,8 +13,7 @@ fun Pokemon.getBucket(): String? {
     if (bucket == null) {
         debugger.debug(
             "Could not determine spawn bucket of ${getIdentifier()}. " +
-                    "Common reasons: unnatural spawn, pre-TimCore spawn, or data erased by another mod.",
-            true
+                    "Common reasons: unnatural spawn, pre-TimCore spawn, or data erased by another mod."
         )
     }
     return bucket
